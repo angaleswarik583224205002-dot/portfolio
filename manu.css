@@ -1,0 +1,41 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color:blue;
+}
+
+/* Header Styles */
+header {
+  background: #007BFF;
+  color:aqua;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Section Styles */
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #007BFF;
+}
+
+/* Footer Styles */
+footer {
+  background:cadetblue;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
